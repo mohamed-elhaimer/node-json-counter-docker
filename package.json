@@ -1,0 +1,16 @@
+{
+  "name": "json-counter-docker",
+  "version": "1.0.0",
+  "description": "Visit counter app (Docker) - by Mohamed El Haimer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Mohamed El Haimer",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
